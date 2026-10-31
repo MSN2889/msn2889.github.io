@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mohammed Sakib Noor</title>
+    <meta name="description" content="Mohammed Sakib Noor — PhD researcher in computational protein engineering, AI-guided biomolecular design, and machine learning for biology.">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/3dmol@2.1.0/build/3Dmol-min.js"></script>
+  </head>
+  <body>
+    <main class="page">
+      <article class="sheet" aria-label="Mohammed Sakib Noor portfolio">
+        <nav class="topnav" aria-label="Primary navigation">
+          <a class="active" href="/">Mohammed Sakib Noor</a>
+          <a href="#publications">Publications</a>
+          <a href="#about">About</a>
+        </nav>
+
+        <header class="intro">
+          <h1>Mohammed Sakib Noor</h1>
+          <p class="subname">Computational Protein Engineering / AI-guided Biomolecular Design</p>
+          <p class="summary">
+            PhD researcher with experience in computational protein design, machine learning for biology, and wet-lab validation. Skilled in protein language models, structure prediction, and graph neural networks applied to biosensor design, enzyme engineering, and vaccine development. 7 publications, 1 US patent.
+          </p>
+          <p class="quicklinks">
+            Links:
+            <a href="mailto:msnoor23@iastate.edu">Email</a>
+            <a href="https://www.linkedin.com/in/mohammedsakibnoor2889/">LinkedIn</a>
+            <a href="https://scholar.google.com/">Scholar</a>
+          </p>
+          <!-- Add your portrait: save as assets/portrait.jpg and uncomment -->
+          <!-- <img class="portrait" src="./assets/portrait.jpg" alt="Mohammed Sakib Noor"> -->
+        </header>
+
+        <section id="about">
+          <h2>About</h2>
+          <div class="copy">
+            <p>
+              I work at the intersection of machine learning and protein engineering. My research uses protein language models, structure prediction tools, and graph neural networks to design biomolecules with therapeutic and diagnostic applications.
+            </p>
+            <p>
+              Currently, I am a PhD student in Chemical Engineering at
+              <a href="https://www.cbe.iastate.edu/">Iowa State University</a>, working in the
+              <a href="https://chowdhurylab.github.io">Chowdhury Lab</a>. My projects span biosensor design, peptide vaccine pipelines, nanobody engineering, enzyme kinetics prediction, and enteric methanogenesis inhibitor discovery.
+            </p>
+            <p>
+              I have bench-to-compute fluency — from microbial cell culture and reactor operation to HPC cluster computing. Before Iowa State, I earned my B.Sc. in Chemical Engineering from
+              <a href="https://www.buet.ac.bd/">BUET</a> (Bangladesh), where I worked on hydrothermal carbonization, spatial optimization, and molecular dynamics.
+            </p>
+          </div>
+        </section>
+
+        <!-- ── 3D Structure Viewer ── -->
+
+        <section id="structures">
+          <div class="struct-nav">
+            <!-- Update data-pdb values with correct PDB IDs as needed -->
+            <button class="struct-btn active" data-pdb="6M0J" data-caption="SARS-CoV-2 RBD bound to ACE2 (PDB: 6M0J)">RBD</button>
+            <button class="struct-btn" data-pdb="1Z68" data-caption="FAP family — DPP4 prolyl peptidase (PDB: 1Z68)">FAP</button>
+            <button class="struct-btn" data-pdb="5XJH" data-caption="IsPETase — PET-degrading enzyme (PDB: 5XJH)">IsPETase</button>
+            <button class="struct-btn" data-pdb="1AO7" data-caption="TCR αβ — Tax peptide / HLA-A2 complex (PDB: 1AO7)">TCR</button>
+          </div>
+          <div id="mol-viewer"></div>
+          <p class="struct-caption" id="mol-caption">SARS-CoV-2 RBD bound to ACE2 (PDB: 6M0J)</p>
+        </section>
+
+        <!-- ── Publications (prominent) ── -->
+
+        <section id="publications">
+          <h2>Publications &amp; Patent</h2>
+          <ul class="pub-list">
+            <li>
+              <span class="pub-year">2025</span>
+              <span class="pub-authors"><span class="me">Noor, M. S.</span>, et al.</span>
+              <span class="pub-title">"Next-generation metabolic models informed by biomolecular simulations."</span>
+              <span class="pub-venue">Current Opinion in Biotechnology</span> 91 (2025).
+            </li>
+            <li>
+              <span class="pub-year">2025</span>
+              <span class="pub-authors">Teoh, Y. C., <span class="me">Noor, M. S.</span>, et al.</span>
+              <span class="pub-title">"Viral escape-inspired framework for dual bait protein biosensor design."</span>
+              <span class="pub-venue">PLOS Computational Biology</span> (2025).
+            </li>
+            <li>
+              <span class="pub-year">2026</span>
+              <span class="pub-authors">Aryee, R., et al. (incl. <span class="me">Noor, M. S.</span>)</span>
+              <span class="pub-title">"Structural and Metabolic Characterization of Ni(I)-inhibitors..."</span>
+              <span class="pub-venue">bioRxiv</span> (2026).
+            </li>
+            <li>
+              <span class="pub-year">2025</span>
+              <span class="pub-authors">Sajeevan, K. A., et al. (incl. <span class="me">Noor, M. S.</span>)</span>
+              <span class="pub-title">"Robust prediction of enzyme variant kinetics with RealKcat."</span>
+              <span class="pub-venue">bioRxiv</span> (2025).
+            </li>
+            <li>
+              <span class="pub-year">2021</span>
+              <span class="pub-authors">Shadman, S. A., Sadab, I. H., <span class="me">Noor, M. S.</span>, et al.</span>
+              <span class="pub-title">"Benzalkonium Chloride Based Antibacterial Paper..."</span>
+              <span class="pub-venue">ChemEngineering</span> 5, no. 1 (2021).
+            </li>
+            <li>
+              <span class="pub-year">Under review</span>
+              <span class="pub-authors">Sadab, I. H., <span class="me">Noor, M. S.</span>, et al.</span>
+              <span class="pub-title">"Spatial optimization model for MSW management by HTC."</span>
+              <span class="pub-venue">Energy for Sustainable Development</span>.
+            </li>
+          </ul>
+          <div class="patent">
+            <span class="pub-year">Patent</span>
+            <span class="pub-authors">Chowdhury, R. &amp; <span class="me">Noor, M. S.</span></span>
+            US20250378916A1 (2025). Assignee: ISURF.
+          </div>
+        </section>
+
+        <!-- ── Research: Project Pipeline Cards ── -->
+
+        <section id="research">
+          <h2>Research</h2>
+
+          <div class="entries">
+            <div class="entry">
+              <p class="time">Aug 2023 - Present</p>
+              <h3>Graduate Research Assistant, Chowdhury Lab, Iowa State University</h3>
+            </div>
+          </div>
+
+          <div class="project-cards">
+
+            <div class="project-card">
+              <div class="card-header">
+                <h3>Bindshift — Protein Biosensor Design</h3>
+                <span class="card-tag">Published · Patented</span>
+              </div>
+              <div class="pipeline">
+                <div class="pipeline-step">
+                  <span class="step-label">problem</span>
+                  <span class="step-text">Detect viral immune-escape mutations before they spread</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">method</span>
+                  <span class="step-text">BFS mutation tree search + ESM protein language model, 3 design modes (integer optimization, PyRosetta, ProteinMPNN)</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">result</span>
+                  <span class="step-text">~70% of SARS-CoV-2 KP.2 escape mutations identified across 30 strains; validated on Raf-Ras-Rap1a</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="card-header">
+                <h3>Peptide Vaccine Design — Mayo Clinic</h3>
+                <span class="card-tag">Ongoing</span>
+              </div>
+              <div class="pipeline">
+                <div class="pipeline-step">
+                  <span class="step-label">problem</span>
+                  <span class="step-text">Design diverse SARS-CoV-2 peptide vaccines covering multiple epitope classes</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">method</span>
+                  <span class="step-text">Epitope–TCR matching (MIRA/IEDB), stitchr reconstruction, flanking mutagenesis, NetMHCpan scoring, ESMC 600M embedding + Leiden clustering</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">result</span>
+                  <span class="step-text">193 TCR–peptide pairs → 20 candidate vaccine designs (14 cluster medoids + 6 class reps) across 13 peptide classes</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="card-header">
+                <h3>Enteric Methanogenesis Inhibitors</h3>
+                <span class="card-tag">2 Preprints</span>
+              </div>
+              <div class="pipeline">
+                <div class="pipeline-step">
+                  <span class="step-label">problem</span>
+                  <span class="step-text">Identify compounds that suppress enteric methane emissions from cattle</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">method</span>
+                  <span class="step-text">GNN molecular embeddings + t-SNE on ~50,000 bovine metabolites; nearest-cluster ranking</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">result</span>
+                  <span class="step-text">8 candidates tested in two rounds of <em>in vitro</em> anaerobic bovine ruminal fluid fermentations</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="card-header">
+                <h3>RealKcat — Enzyme Kinetics Prediction</h3>
+                <span class="card-tag">1 Preprint</span>
+              </div>
+              <div class="pipeline">
+                <div class="pipeline-step">
+                  <span class="step-label">problem</span>
+                  <span class="step-text">Enzyme kinetic data is scattered and error-prone across databases</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">method</span>
+                  <span class="step-text">Manual curation of ~500 BRENDA entries, cross-referencing 2,158 articles</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">result</span>
+                  <span class="step-text">27,176-entry KinHub-27k dataset (1,804 errors corrected); model &gt;85% accuracy, 96% on industrial PafA</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="card-header">
+                <h3>FAP Nanobody Design</h3>
+                <span class="card-tag">Ongoing</span>
+              </div>
+              <div class="pipeline">
+                <div class="pipeline-step">
+                  <span class="step-label">problem</span>
+                  <span class="step-text">Design high-affinity nanobodies against Fibroblast Activation Protein</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">method</span>
+                  <span class="step-text">De novo CDR redesign on cryo-EM I3 scaffold — Germinal (AF2 hallucination + Chai-1) and BoltzGen (diffusion + Boltz-2)</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">result</span>
+                  <span class="step-text">Scored by interface ipTM, H-bonds, and buried SASA</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card">
+              <div class="card-header">
+                <h3>RNA Aptamer Binding — CmeC</h3>
+                <span class="card-tag">Ongoing</span>
+              </div>
+              <div class="pipeline">
+                <div class="pipeline-step">
+                  <span class="step-label">problem</span>
+                  <span class="step-text">Map how aptamers bind the CmeC efflux pump in <em>C. jejuni</em></span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">method</span>
+                  <span class="step-text">AF3 complex prediction, xBind scoring, Boltz-2 vs AF3 fold comparison across 22 aptamers</span>
+                </div>
+                <div class="pipeline-arrow">↓</div>
+                <div class="pipeline-step">
+                  <span class="step-label">result</span>
+                  <span class="step-text">β-barrel anchor-patch analysis → R104 identified as primary extracellular anchor residue</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Earlier positions -->
+          <div class="entries" style="margin-top: 18px;">
+            <div class="entry">
+              <p class="time">Aug 2022 - Feb 2023</p>
+              <div>
+                <h3>Assistant Research Engineer, InConSolE, BUET</h3>
+                <ul>
+                  <li>First pilot HTC-based biomass processing plant in Bangladesh. Led batch runs: waste sorting, size reduction, hydrothermal carbonization at 180–220°C, elemental analysis.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="entry">
+              <p class="time">Jul 2020 - May 2022</p>
+              <div>
+                <h3>Undergraduate Research, SEER Group, BUET</h3>
+                <ul>
+                  <li>GAMS/CPLEX linear program optimizing HTC plant placement across 900 locations. Under review at <em>Energy for Sustainable Development</em>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Education</h2>
+          <div class="entries">
+            <div class="entry">
+              <p class="time">2023 - Present</p>
+              <div>
+                <h3>Ph.D. in Chemical Engineering</h3>
+                <p class="muted">Iowa State University — Advisor: Dr. Ratul Chowdhury</p>
+              </div>
+            </div>
+            <div class="entry">
+              <p class="time">2017 - 2022</p>
+              <div>
+                <h3>B.Sc. in Chemical Engineering (GPA: 3.70/4.00)</h3>
+                <p class="muted">Bangladesh University of Engineering and Technology (BUET)</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Skills</h2>
+          <div class="skills">
+            <p class="skill-group"><span class="skill-label">Computational Biology</span> ESM / ProteinMPNN / RFdiffusion / AlphaFold / Boltz / PyRosetta / Molecular Dynamics / Molecular Docking (Haddock) / PyMol</p>
+            <p class="skill-group"><span class="skill-label">ML &amp; Programming</span> Python / SVR/SVM / SVM-RFE / Neural Networks / GAMS</p>
+            <p class="skill-group"><span class="skill-label">Laboratory</span> Microbial Cell Culture / Reactor Design</p>
+          </div>
+        </section>
+
+        <section>
+          <h2>Teaching</h2>
+          <div class="entries">
+            <div class="entry">
+              <p class="time">Spring 2025</p>
+              <div>
+                <h3>TA, CHE 4300 Process and Plant Design</h3>
+                <p class="muted">Aspen HYSYS capstone project for seniors</p>
+              </div>
+            </div>
+            <div class="entry">
+              <p class="time">Fall 2025</p>
+              <div>
+                <h3>TA, CHE 3250 Chemical Engineering Laboratory I</h3>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Honors &amp; Service</h2>
+          <ul>
+            <li>Dean's List Scholarship, BUET — GPA ≥ 3.75 (1st and 3rd academic year)</li>
+            <li>Professional Development Co-Chair, CEGSO, ISU (2024–2025)</li>
+            <li>Review Board Member, Summer Undergraduate Research Program, Dordt University</li>
+            <li>Mentor, Scientific Communication Course, ISU</li>
+            <li>Trainer, Computer-Aided Drug &amp; Peptide Design, RGRC</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Links</h2>
+          <div class="links">
+            <a href="mailto:msnoor23@iastate.edu">msnoor23@iastate.edu</a>
+            <a href="https://www.linkedin.com/in/mohammedsakibnoor2889/">LinkedIn</a>
+            <a href="https://scholar.google.com/">Google Scholar</a>
+          </div>
+        </section>
+      </article>
+    </main>
+
+    <script>
+      (function () {
+        var viewerEl = document.getElementById("mol-viewer");
+        var captionEl = document.getElementById("mol-caption");
+        var buttons = document.querySelectorAll(".struct-btn");
+        var viewer = null;
+
+        function loadStructure(pdb, caption) {
+          if (!viewer) {
+            viewer = $3Dmol.createViewer(viewerEl, {
+              backgroundColor: "white",
+              antialias: true,
+            });
+          }
+          viewer.clear();
+          captionEl.textContent = caption;
+          $3Dmol.download("pdb:" + pdb, viewer, {}, function () {
+            viewer.setStyle({}, { cartoon: { color: "spectrum" } });
+            viewer.zoomTo();
+            viewer.spin("y", 0.4);
+            viewer.render();
+          });
+        }
+
+        buttons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            buttons.forEach(function (b) { b.classList.remove("active"); });
+            btn.classList.add("active");
+            loadStructure(btn.dataset.pdb, btn.dataset.caption);
+          });
+        });
+
+        loadStructure("6M0J", "SARS-CoV-2 RBD bound to ACE2 (PDB: 6M0J)");
+      })();
+    </script>
+  </body>
+</html>
