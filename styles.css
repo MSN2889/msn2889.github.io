@@ -46,6 +46,7 @@ a:focus-visible {
   width: 100%;
   min-height: 100vh;
   padding: 32px 18px 64px;
+  margin-left: 120px;
 }
 
 .sheet {
@@ -53,35 +54,45 @@ a:focus-visible {
   margin: 0 auto;
 }
 
-/* ── Navigation ── */
+/* ── Side Navigation ── */
 
-.topnav {
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 120px;
+  height: 100vh;
+  padding: 32px 0 32px 18px;
   display: flex;
-  align-items: center;
-  gap: 0;
-  border-bottom: 2px solid var(--line);
-  margin-bottom: 24px;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 10;
 }
 
-.topnav a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 34px;
-  padding: 0 16px;
+.sidenav a {
+  display: block;
+  padding: 5px 10px;
   color: var(--muted);
   font-size: 12px;
-  line-height: 1;
-  border-bottom: 2px solid transparent;
-  transform: translateY(2px);
+  line-height: 1.4;
+  border-left: 2px solid transparent;
 }
 
-.topnav a:first-child {
-  padding-left: 14px;
-}
-
-.topnav a.active {
+.sidenav a:first-child {
   color: var(--accent);
-  border-bottom-color: var(--accent-light);
+  font-weight: 700;
+  margin-bottom: 10px;
+  border-left: none;
+}
+
+.sidenav a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.sidenav a.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
 }
 
 /* ── Header ── */
@@ -398,22 +409,18 @@ li::before {
 
 /* ── Responsive ── */
 
-@media (max-width: 700px) {
+@media (max-width: 800px) {
+  .sidenav {
+    display: none;
+  }
+
   .page {
+    margin-left: 0;
     padding: 18px 14px 48px;
   }
 
   .sheet {
     width: 100%;
-  }
-
-  .topnav {
-    overflow-x: auto;
-  }
-
-  .topnav a {
-    flex: 0 0 auto;
-    padding: 0 12px;
   }
 
   .portrait {
